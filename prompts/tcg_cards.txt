@@ -1,0 +1,18 @@
+[action]
+create a script to create a table that I will use to make my DB on myphpadmin
+
+
+[context]
+-the first table is a table to save a yu-gi-oh cards
+-the second table is a table to save the collection
+
+connect to tables with foreign key
+
+[information]
+First Table: tbl_cards
+-all the informations that you need are into the image (../assets/yu-gi-oh_card.png)
+
+Second Table: tbl_collections
+-id
+-collectionSetName
+-release Date
